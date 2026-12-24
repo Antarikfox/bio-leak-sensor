@@ -14,6 +14,8 @@
 
 ---
 
+[![Quality Control](https://github.com/Antarikfox/bio-leak-sensor/actions/workflows/quality.yml/badge.svg)](https://github.com/Antarikfox/bio-leak-sensor/actions/workflows/quality.yml)
+
 ## Three states. One instrument.
 
 A water-leak indicator inspired by physical instrumentation: a sculpted ceramic enclosure, dark convex glass, state-dependent illumination and three recessed phosphor indicators. The card displays real Home Assistant entity state rather than pretending that a demonstration is live data.
