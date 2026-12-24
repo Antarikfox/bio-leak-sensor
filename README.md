@@ -36,7 +36,17 @@ A water-leak indicator inspired by physical instrumentation: a sculpted ceramic 
 - Small author signature on the instrument and an author link in settings.
 - No separate demo buttons in the dashboard card.
 
-## Install
+## Install via HACS (custom repository)
+
+[![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Antarikfox&repository=bio-leak-sensor&category=plugin)
+
+Requires an existing HACS installation. Open the link above, or open HACS → menu → Custom repositories, add `https://github.com/Antarikfox/bio-leak-sensor` and select **Dashboard** (Plugin). Download BIO LEAK SENSOR, reload the frontend, then add the manual YAML card below. Check Dashboard Resources for the HACS-managed module if it is not registered automatically. Do not register both the manual and HACS copies.
+
+Until a GitHub Release is published, HACS uses the default branch. This is a custom repository, not an official HACS catalog listing. Live HACS installation has not yet been verified.
+
+**Установка через HACS:** добавь репозиторий как Dashboard, скачай карточку, обнови интерфейс и используй YAML ниже. Не подключай одновременно ручную и HACS-версию.
+
+## Install manually
 
 1. Download `bio-leak-sensor-card.js` from this repository.
 2. Copy it to `/config/www/bio-leak-sensor-card.js` in Home Assistant.
